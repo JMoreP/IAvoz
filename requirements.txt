@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
+torchcodec
+coqui-tts[codec]
+transformers>=4.57,<5.0
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-jose
+passlib
+bcrypt<4.1
+python-multipart
+pydub
