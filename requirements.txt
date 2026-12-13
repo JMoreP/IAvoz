@@ -2,8 +2,7 @@
 torch
 torchaudio
 torchcodec
-coqui-tts[codec]
-transformers>=4.57,<5.0
+f5-tts
 fastapi
 uvicorn[standard]
 sqlalchemy
